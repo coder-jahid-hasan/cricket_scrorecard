@@ -1,0 +1,95 @@
+{
+  "teams": {
+    "teamA": {
+      "name": "A",
+      "players": [
+        {
+          "name": "Jahid",
+          "runs": 0,
+          "balls": 0,
+          "image": ""
+        },
+        {
+          "name": "Hasan",
+          "runs": 0,
+          "balls": 0,
+          "image": ""
+        },
+        {
+          "name": "Jibon",
+          "runs": 0,
+          "balls": 0,
+          "image": ""
+        }
+      ],
+      "logo": ""
+    },
+    "teamB": {
+      "name": "B",
+      "players": [
+        {
+          "name": "Rana",
+          "runs": 0,
+          "balls": 0,
+          "image": ""
+        },
+        {
+          "name": "Billal",
+          "runs": 0,
+          "balls": 0,
+          "image": ""
+        }
+      ],
+      "logo": ""
+    }
+  },
+  "match_title": "Match",
+  "start_time": "TBC",
+  "battingTeam": "teamB",
+  "totalRuns": 19,
+  "wickets": 0,
+  "overs": "1.0",
+  "striker": {
+    "name": "Rana",
+    "runs": 7,
+    "balls": 3,
+    "image": ""
+  },
+  "nonStriker": {
+    "name": "Billal",
+    "runs": 12,
+    "balls": 3,
+    "image": ""
+  },
+  "bowler": "-",
+  "next_batsman_index": 0,
+  "bowler_index": 0,
+  "fall_of_wickets": [],
+  "bowling_card": {
+    "Jahid": {
+      "balls": 6,
+      "runs": 19,
+      "wickets": 0,
+      "maidens": 0,
+      "name": "Jahid",
+      "team": "A"
+    }
+  },
+  "runs_this_over": 0,
+  "this_over_events": [],
+  "partnership": {
+    "runs": 19,
+    "balls": 6
+  },
+  "player_card_visible": false,
+  "partnership_visible": false,
+  "target_visible": true,
+  "runs_comparison_visible": false,
+  "max_overs": 2,
+  "max_wickets": 3,
+  "target": 38,
+  "innings_active": true,
+  "innings_number": 2,
+  "assigned_match_id": "1765540026",
+  "balls_this_over": 0
+}

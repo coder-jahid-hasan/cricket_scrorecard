@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Scorecard Overlay</title>
+    <link rel="stylesheet" href="css/overlay.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="overlay-bar">
+        <div class="main-group">
+            <div class="team-section">
+                <img id="team-logo" src="" alt="" class="logo">
+                <span id="team-name" class="team-name">TEAM</span>
+            </div>
+
+            <div class="score-section">
+                <span id="score">0/0</span>
+                <span id="overs">(0.0)</span>
+                <div id="target-mini-display" class="mini-stat hidden">
+                    <span class="stat-label">Target</span>
+                    <span id="comparison-target-mini" class="stat-value">0</span>
+                </div>
+            </div>
+            <div class="data-group">
+            <div class="players-group">
+                <div class="player-section" id="striker">
+                    <span class="player-name">Striker</span>
+                    <span class="player-score">0 (0)</span>
+                </div>
+
+                <div class="player-section" id="non-striker">
+                    <span class="player-name">Non-Striker</span>
+                    <span class="player-score">0 (0)</span>
+                </div>
+            </div>
+            <div class="data-stack">
+                <div id="partnership-display" class="data-section hidden">
+                    <div class="partnership-mini">
+                        <div class="mini-stat">
+                             <span class="stat-value">PARTNERSHIP</span>
+                            <span id="partnership-runs-mini" class="stat-value">0</span>
+                            <span class="stat-value">off</span>
+                            <span id="partnership-balls-mini" class="stat-value">0</span>
+                            <span class="stat-value">balls</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="runs-comparison-display" class="data-section hidden">
+                    <div class="comparison-mini">
+                        <div class="mini-stat">
+                            <span id="comparison-needed-mini" class="stat-value">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <div class="bottom-section">
+            <div class="bowler-section">
+                <div class="bowler-line">
+                    <span class="bowl-label">BOWL</span>
+                    <span id="bowler-name">-</span>
+                    <span id="bowler-figures">0/0</span>
+                </div>
+                <div id="this-over" class="this-over-line" aria-hidden="true"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/overlay.js"></script>
+</body>
+</html>

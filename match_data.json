@@ -1,0 +1,52 @@
+{
+  "teams": {
+    "teamA": {
+      "name": "Team A",
+      "players": [],
+      "logo": ""
+    },
+    "teamB": {
+      "name": "Team B",
+      "players": [],
+      "logo": ""
+    }
+  },
+  "match_title": "Match",
+  "start_time": "TBC",
+  "battingTeam": "teamA",
+  "totalRuns": 4242,
+  "wickets": 0,
+  "overs": "0.0",
+  "striker": {
+    "name": "-",
+    "runs": 0,
+    "balls": 0,
+    "image": ""
+  },
+  "nonStriker": {
+    "name": "-",
+    "runs": 0,
+    "balls": 0,
+    "image": ""
+  },
+  "bowler": "-",
+  "next_batsman_index": 0,
+  "bowler_index": 0,
+  "fall_of_wickets": [],
+  "bowling_card": {},
+  "runs_this_over": 0,
+  "this_over_events": [],
+  "partnership": {
+    "runs": 0,
+    "balls": 0
+  },
+  "player_card_visible": false,
+  "partnership_visible": false,
+  "target_visible": false,
+  "runs_comparison_visible": false,
+  "max_overs": null,
+  "max_wickets": null,
+  "target": null,
+  "innings_active": false,
+  "innings_number": 1
+}

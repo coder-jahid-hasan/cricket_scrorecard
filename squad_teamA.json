@@ -1,0 +1,30 @@
+{
+  "name": "Green team 1",
+  "players": [
+    {
+      "name": "Jahid",
+      "image": ""
+    },
+    {
+      "name": "Ruman",
+      "image": ""
+    },
+    {
+      "name": "Juny",
+      "image": ""
+    },
+    {
+      "name": "Saiful sayal",
+      "image": ""
+    },
+    {
+      "name": "Nirob Sayal",
+      "image": "unnamed.jpg"
+    },
+    {
+      "name": "Arif",
+      "image": "unnamed.jpg"
+    }
+  ],
+  "timestamp": 1
+}

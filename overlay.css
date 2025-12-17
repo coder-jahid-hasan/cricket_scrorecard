@@ -1,0 +1,299 @@
+/* -------------------------------------------------
+   GLOBAL
+------------------------------------------------- */
+body {
+    font-family: 'Roboto Condensed', sans-serif;
+    background-color: transparent;
+    color: white;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+/* -------------------------------------------------
+   MAIN OVERLAY BAR
+------------------------------------------------- */
+.overlay-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 96px;
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    padding-right: 12px;
+    background: linear-gradient(to right, #00284d, #014d82, #017bb5);
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
+    border-top: 3px solid #FFD700;
+}
+
+/* -------------------------------------------------
+   TEAM SECTION (LEFT BOX)
+------------------------------------------------- */
+.team-section {
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    height: 100%;
+    background: linear-gradient(#FFD700, #e6be00);
+    color: #000;
+    border-right: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    margin-right: 12px;
+}
+
+.team-name {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* -------------------------------------------------
+   SCORE
+------------------------------------------------- */
+.score-section {
+    padding: 0 18px;
+    font-size: clamp(16px, 3vw, 25px);
+    color: #fff;
+    text-shadow: 0 0 8px rgba(0,0,0,0.6);
+    white-space: nowrap;
+    border-right: 2px solid rgba(255, 255, 255, 0.12);
+}
+
+#overs {
+    font-size: 16px;
+    color: #d4e9ff;
+    margin-left: 10px;
+}
+#target-display {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Divider */
+.separator {
+    width: 2px;
+    height: 60%;
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* -------------------------------------------------
+   STRUCTURE GROUPING
+------------------------------------------------- */
+.main-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.players-group {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* -------------------------------------------------
+   BATSMEN INFO
+------------------------------------------------- */
+.player-section {
+    padding: 0 12px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    gap: 6px; 
+    color: #ffffff;
+    min-width: 110px;
+    max-width: 260px;
+    overflow: hidden;
+}
+
+.player-name {
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#striker .player-name::after {
+    content: ' *';
+    color: #FFD700;
+}
+
+.player-score {
+    color: #cde6ff;
+    font-size: 14px;
+    margin-left: 0;
+}
+
+/* -------------------------------------------------
+   BOTTOM SECTION (PARTNERSHIP / COMPARISON + BOWLER)
+------------------------------------------------- */
+.bottom-section {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 12px;
+    padding: 0 12px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* -------------------------------------------------
+   DATA BOX (PARTNERSHIP / RUN RATE ETC)
+------------------------------------------------- */
+.data-section {
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    padding: 6px 12px;
+    min-width: 120px;
+    max-width: 220px;
+    flex: 0 0 auto;
+}
+
+.data-section.hidden {
+    display: none;
+}
+
+
+.partnership-mini,
+.comparison-mini {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mini-stat {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4px;
+    font-size: 13px;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(0,0,0,0.18), rgba(255,215,0,0.05));
+    border: 1px solid rgba(255,215,0,0.35);
+    padding: 2px 4px;
+}
+
+
+.stat-value {
+    color: #FFD700;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+.data-group {
+    display: flex;
+    flex-direction: column; /* stack vertically */
+    gap: 6px; /* space between players-group and data-stack */
+}
+.data-stack {
+    display: flex;
+    gap: 8px; /* space between partnership and comparison boxes */
+}
+/* -------------------------------------------------
+   BOWLER SECTION (RIGHT)
+------------------------------------------------- */
+.bowler-section {
+    padding: 0 14px 0 20px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.12), rgba(255,255,255,0.06));
+    border-left: 2px solid rgba(255,255,255,0.12);
+    min-width: 160px;
+    text-align: right;
+    margin-left: auto;
+    flex: 0 0 auto;
+}
+
+.bowler-line {
+    display: flex;
+    align-items: center;
+}
+
+.bowler-line span {
+    padding: 0 8px;
+}
+
+.bowler-line span:first-child {
+    background-color: #003f69;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #FFD700;
+}
+
+#bowler-name {
+    color: #d9ecff;
+    font-weight: 700;
+    margin-right: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#bowler-figures {
+    color: #ffd76b;
+    font-weight: 900;
+}
+
+/* -------------------------------------------------
+   THIS OVER BALL EVENTS
+------------------------------------------------- */
+.this-over-line {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+    padding-left: 8px;
+}
+
+.ball-event {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: linear-gradient(#ffffff, #d4d4d4);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 800;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.ball-event.wicket {
+    background: linear-gradient(#FF3B30, #c41818);
+    color: white;
+}
+
+.ball-event.four {
+    background: linear-gradient(#2196F3, #0d47a1);
+    color: white;
+}
+
+.ball-event.six {
+    background: linear-gradient(#9C27B0, #6a0080);
+    color: white;
+}
+
+/* -------------------------------------------------
+   RESPONSIVE
+------------------------------------------------- */
+@media (max-height: 480px), (max-width: 780px) {
+    .overlay-bar { height: 70px; }
+    .team-name { font-size: 18px; }
+    .score-section { font-size: 20px; }
+    .player-section { min-width: 90px; }
+    .bowler-section { min-width: 120px; }
+}
